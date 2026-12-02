@@ -136,16 +136,20 @@ section{padding-block:36px}
 .mov{display:flex;gap:12px;background:var(--bg);border:1px solid var(--tint-line);padding:14px}
 .av{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;font-size:14px}
 .main-grid{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:48px}
-.articulos-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.36fr);grid-template-areas:"lista columna";align-items:start;gap:28px;margin-top:24px}
+.articulos-layout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"lista lista columna";align-items:start;gap:24px;margin-top:24px;--articulo-copy-height:15rem}
 .articulos-lista{grid-area:lista;min-width:0}
+.sect-articulos-portada>.g3{margin-top:12px}
 .articulos-lista>.g3{grid-template-columns:repeat(2,minmax(0,1fr))}
-.perspectiva-panel{grid-area:columna;position:sticky;top:calc(64px + env(safe-area-inset-top,0px));padding:20px;background:var(--soft);border:1px solid var(--line);border-top:3px solid var(--brand)}
-.perspectiva-panel img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:65% 27%;margin-bottom:14px}
-.perspectiva-panel h2{font-family:var(--serif);font-size:clamp(27px,3vw,36px);line-height:1.05;margin:0 0 4px}
-.perspectiva-panel p{margin:0 0 12px;color:var(--muted);font-size:15px}
-.perspectiva-panel .more{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
-@media(max-width:860px){.articulos-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"columna" "lista";gap:10px}.perspectiva-panel{position:static;display:grid;grid-template-columns:minmax(72px,120px) minmax(0,1fr);gap:14px;align-items:center}.perspectiva-panel img{margin:0;aspect-ratio:1;object-position:68% 25%}.perspectiva-panel p{margin:4px 0 0}}
-@media(max-width:560px){.articulos-lista>.g3{grid-template-columns:minmax(0,1fr)}.perspectiva-panel{padding:14px;grid-template-columns:minmax(64px,86px) minmax(0,1fr)}}
+.articulos-lista .card>span,.perspectiva-panel .perspectiva-copy{display:flex;flex-direction:column;gap:8px;min-block-size:var(--articulo-copy-height);padding:18px 20px 22px}
+.articulos-lista .card h3,.perspectiva-panel h2{font-size:clamp(1.2rem,2.1vw,1.4375rem);line-height:1.15;margin:0}
+.articulos-lista .card .more,.perspectiva-panel .more{margin-top:auto}
+.card.perspectiva-panel{grid-area:columna;position:sticky;top:calc(64px + env(safe-area-inset-top,0px));padding:0;background:var(--soft)}
+.perspectiva-panel img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:65% 27%}
+.perspectiva-panel p{margin:0}
+.perspectiva-panel .more{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:860px){.articulos-layout{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"columna ." "lista lista"}.card.perspectiva-panel{position:static}}
+@media (561px <= width <= 670px), (861px <= width <= 980px){.articulos-layout{--articulo-copy-height:16.25rem}}
+@media(max-width:560px){.articulos-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"columna" "lista"}.articulos-lista>.g3{grid-template-columns:minmax(0,1fr)}}
 .news a{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
 .news .thumb{aspect-ratio:4/3;background:var(--ph);max-width:100%}
 .news h3{font-size:22px;line-height:1.2;margin-block:4px}
@@ -957,7 +961,7 @@ function vPortada(){
   h+='<div class="list"><div class="lab" style="color:var(--fg);font-weight:700;border-bottom:2px solid var(--fg);padding-bottom:10px">Lo más leído</div>'+NP.slice(0,5).map(function(n,i){return '<a href="#'+n.id+'"><span class="num" style="font-size:20px;min-width:20px">'+(i+1)+'</span><span>'+esc(n.t)+'</span></a>';}).join('')+'</div>';
   h+='<div class="box"><div class="lab" style="color:var(--accent)">¿Tienes una noticia?</div><h3 style="font-size:21px">Envía tu nota de prensa</h3><p class="meta" style="font-size:14px">Lanzamientos, campañas, nombramientos y cuentas nuevas de la industria.</p><a class="btn" href="#envia-nota">Enviar nota</a></div>';
   h+=nlForm('boletin')+'</aside></div></section>';
-  h+='<section class="wrap" style="padding-top:0"><div class="sec-head"><h2>Artículos</h2><a class="more" href="#articulos">Todos los artículos →</a></div>'+artCards(ART.slice(0,3))+'</section>';
+  h+='<section class="wrap sect-articulos-portada" style="padding-top:0"><div class="sec-head"><h2>Artículos</h2><a class="more" href="#articulos">Todos los artículos →</a></div>'+artCards(ART.slice(0,3))+'</section>';
   h+='<section class="mv-sec"><div class="wrap"><div class="sec-head"><h2>Movimientos de la industria</h2><a class="more" href="#movimientos">Ver todos →</a></div><div class="mv-grid"><div><h3 class="mv-h">Nuevos roles</h3>'+movRoles(movOrden(ROLES).slice(0,3))+'</div><div><h3 class="mv-h">Cuentas y aperturas</h3>'+movCuentas(movOrden(CUENTAS).slice(0,3))+'</div></div></div></section>';
   if(camp.length) h+='<section class="lz-sec"><div class="wrap"><div class="sec-head"><h2>Lanzamientos, nueva imagen y nuevos productos</h2><a class="more" href="#noticias">Todas las noticias →</a></div><div class="g4 lz-grid">'+camp.map(function(c){return '<a class="lz-card" href="#'+c.id+'"><span class="lz-img"><img src="'+W(c.img)+'" alt="" loading="lazy"><span class="lz-tag">'+esc(c.lz)+'</span></span><h3>'+esc(c.t)+'</h3><span class="meta">Publicado el '+fFecha(c.d)+'</span></a>';}).join('')+'</div></div></section>';
   h+='<section class="wrap"><div class="g3"><div class="list"><div class="lab" style="color:var(--fg);font-weight:700;border-bottom:2px solid var(--fg);padding-bottom:10px">Aprende · CIMA Learning</div>'+AP.slice(0,3).map(function(a){return '<a href="#aprende" style="flex-direction:column;gap:3px"><span class="kick">'+esc(a[0])+'</span><span>'+esc(a[1])+'</span></a>';}).join('')+'<a class="more" href="#aprende" style="margin-top:10px">Ver toda la formación →</a></div>';
@@ -1259,11 +1263,11 @@ document.addEventListener("click",function(e){
 document.addEventListener("keydown",function(e){ if(e.key==="Escape") dirCerrar(); });
 
 function artCards(list){
-  return '<div class="g3" style="margin-top:12px">'+list.map(function(a){return '<a class="card" href="#'+a.id+'" style="padding:0;overflow:hidden">'+(a.img?'<img src="'+W(a.img)+'" alt="'+esc(a.cap||a.t)+'" style="width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 25%;display:block">':'<div class="ph" style="aspect-ratio:3/2">[Foto del autor]</div>')+'<span style="display:flex;flex-direction:column;gap:8px;padding:18px 20px 22px"><span class="kick">'+esc(a.sec)+'</span><h3>'+esc(a.t)+'</h3><span class="meta">'+esc((a.by||'').split(' · ')[0])+'</span><span class="more">Leer artículo →</span></span></a>';}).join('')+'</div>';
+  return '<div class="g3">'+list.map(function(a){return '<a class="card" href="#'+a.id+'" style="padding:0;overflow:hidden">'+(a.img?'<img src="'+W(a.img)+'" alt="'+esc(a.cap||a.t)+'" style="width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 25%;display:block">':'<div class="ph" style="aspect-ratio:3/2">[Foto del autor]</div>')+'<span style="display:flex;flex-direction:column;gap:8px;padding:18px 20px 22px"><span class="kick">'+esc(a.sec)+'</span><h3>'+esc(a.t)+'</h3><span class="meta">'+esc((a.by||'').split(' · ')[0])+'</span><span class="more">Leer artículo →</span></span></a>';}).join('')+'</div>';
 }
 function vArticulos(){
   return '<section class="wrap"><div class="kick">Artículos</div><h1 style="font-size:46px;margin:8px 0 10px">La voz de la industria</h1><p class="dek">Columnas y entrevistas de ganadores de Premios CIMA y referentes del mercadeo y la creatividad en Venezuela.</p>'
-    +'<div class="articulos-layout"><aside class="perspectiva-panel" aria-labelledby="perspectiva-titulo"><img src="img/art-tata.webp" alt="" width="1500" height="1000"><div><h2 id="perspectiva-titulo">Desde mi perspectiva</h2><p>Por Tata López</p><a class="more" href="/desde-mi-perspectiva/">Ver el archivo de la columna</a></div></aside>'
+    +'<div class="articulos-layout"><aside class="card perspectiva-panel" aria-labelledby="perspectiva-titulo"><img src="img/art-tata.webp" alt="" width="1500" height="1000"><div class="perspectiva-copy"><span class="kick">Opinión</span><h2 id="perspectiva-titulo">Desde mi perspectiva</h2><p class="meta">Por Tata López</p><a class="more" href="/desde-mi-perspectiva/">Ver el archivo de la columna</a></div></aside>'
     +'<div class="articulos-lista">'+artCards(ART)+'</div></div></section>';
 }
 function vEnvia(){
