@@ -221,7 +221,7 @@ form.cv input,form.cv select,form.cv textarea{min-height:44px;padding:10px 12px;
 .article h1{font-size:46px;line-height:1.05}
 .article .body p{font-family:var(--serif);font-size:20px;line-height:1.6;margin-bottom:18px}
 .src{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}.src a{color:var(--accent);font-weight:600}.why{background:var(--tint);border:1px solid var(--tint-line);padding:16px;font-size:16px}.flag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:2px 7px;border:1px solid currentColor;white-space:nowrap}.flag.ok{color:var(--accent)}.flag.tbc{color:var(--muted)}td.wrap{white-space:normal;min-width:180px}
-.photo{margin:0;display:flex;flex-direction:column;gap:6px;max-width:100%}.photo img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 30%;display:block;background:var(--ph)}.photo figcaption{font-size:13px;color:var(--muted)}.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}.gal a{display:flex;flex-direction:column;gap:6px;min-width:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--ph)}.gal span{font-size:13px;color:var(--muted)}
+.photo{margin:0;display:flex;flex-direction:column;gap:6px;max-width:100%}.photo img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 30%;display:block;background:var(--ph)}.photo-original img{aspect-ratio:auto;height:auto}.body .photo-original{margin:0 0 18px}.photo figcaption{font-size:13px;color:var(--muted)}.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}.gal a{display:flex;flex-direction:column;gap:6px;min-width:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--ph)}.gal span{font-size:13px;color:var(--muted)}
 .rtabs{display:flex;gap:6px;flex-wrap:wrap;margin-block:20px 8px}.rtabs a{border:1px solid var(--fg);padding:10px 16px;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}.rtabs a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
 .rules{max-width:780px;display:flex;flex-direction:column;gap:14px}.rules h2{font-size:26px;margin-top:22px;padding-top:16px;border-top:2px solid var(--fg)}.rules h3{font-size:19px;margin-top:8px}.rules p,.rules li{font-size:16px;line-height:1.6;max-width:68ch}.rules ul,.rules ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}.rules b{font-weight:700}.rules .tbl table{font-size:15px}.rules td{white-space:normal}.note{font-size:13px;color:var(--muted);font-style:italic}
 .pull{border-block:2px solid var(--fg);padding-block:16px;font-family:var(--serif);font-size:26px;line-height:1.25}
@@ -512,8 +512,21 @@ var N = [
   {
     "id": "n59",
     "d": "2026-12-02",
-    "img": "img/news-n59.jpg",
-    "cap": "Ilustración editorial · Noticias CIMA",
+    "img": "img/diva-lanzamiento.webp",
+    "cap": "Presentación de la nueva imagen de Diva · Foto publicada por El Estímulo",
+    "alt": "Una presentadora en el escenario del lanzamiento de la nueva imagen de Diva",
+    "photos": {
+      "1": {
+        "img": "img/diva-empaques.webp",
+        "cap": "Nuevos empaques de Diva · Foto publicada por El Estímulo",
+        "alt": "Nuevos empaques de Diva en una cesta"
+      },
+      "3": {
+        "img": "img/diva-evento.webp",
+        "cap": "Evento de lanzamiento de la campaña «El ciclo perfecto» · Foto publicada por El Estímulo",
+        "alt": "Vista general del salón y del público durante el lanzamiento de Diva"
+      }
+    },
     "sec": "Marcas",
     "t": "Diva renueva su imagen en Venezuela con la campaña «El ciclo perfecto»",
     "dek": "La marca de cuidado íntimo rediseñó sus empaques para facilitar la elección en el anaquel y acompañó el cambio con una campaña de educación menstrual.",
@@ -986,9 +999,12 @@ function vNoticias(){
   return '<section class="wrap"><div class="kick">Noticias</div><h1 style="font-size:46px;margin:8px 0 10px">Lo último de la industria</h1><p class="dek">Mercadeo, marcas y negocios en Venezuela. Cada nota enlaza a su fuente original.</p><a class="btn dark" href="#envia-nota" style="margin-top:16px">Envía tu nota de prensa</a>'+(function(){var meses=[];NN.forEach(function(n){var m=n.d.slice(0,7);if(meses.indexOf(m)<0)meses.push(m);});var sel=S.mes&&meses.indexOf(S.mes)>=0?S.mes:"todos";var h='<div class="ed-tabs mes-tabs" role="group" aria-label="Archivo por mes" style="margin-top:24px"><button type="button" data-mes="todos" aria-pressed="'+(sel==="todos")+'">Todas</button>'+meses.map(function(m){return '<button type="button" data-mes="'+m+'" aria-pressed="'+(sel===m)+'">'+fMes(m+"-01")+'</button>';}).join('')+'</div>';var ms=sel==="todos"?meses:[sel];h+=ms.map(function(m){var l=NN.filter(function(n){return n.d.slice(0,7)===m;});return '<div style="margin-top:28px;max-width:860px"><div class="lab" style="color:var(--fg);font-weight:700;border-bottom:2px solid var(--fg);padding-bottom:10px">'+fMes(m+"-01")+' · '+l.length+(l.length===1?' nota':' notas')+'</div>'+newsList(l)+'</div>';}).join('');return h;})()+'</section>';
 }
 
+function notaFoto(foto, original){
+  return '<figure class="photo'+(original?' photo-original':'')+'"><img src="'+esc(W(foto.img))+'" alt="'+esc(foto.alt||foto.cap)+'"><figcaption>'+esc(foto.cap)+'</figcaption></figure>';
+}
 function vNota(id){
   var n=nById(id);
-  var h='<section class="wrap"><article class="article"><a class="kick" href="'+(n.kind==="art"?"#articulos":"#noticias")+'">'+n.sec+'</a><h1>'+esc(n.t)+'</h1><p class="dek">'+esc(n.dek)+'</p><div class="meta">'+(n.by?byLink(n.by):'Redacción CIMA')+' · Publicado el '+fFecha(n.d)+'</div>'+shareBar(n)+(n.img?'<figure class="photo"><img src="'+W(n.img)+'" alt="'+esc(n.cap)+'"><figcaption>'+esc(n.cap)+'</figcaption></figure>':'<div class="ph" style="aspect-ratio:16/9">[Imagen de la nota]</div>')+'<div class="body">'+n.body.map(function(p,i){return p.indexOf('## ')===0?'<h2 style="font-size:24px;margin:26px 0 12px">'+esc(p.slice(3))+'</h2>':(p.charAt(0)==='¿'?'<p><b style="font-family:var(--display);font-size:21px">'+esc(p)+'</b></p>':'<p>'+esc(p)+'</p>')+(i===((n.body[1]||'').charAt(0)==='¿'?2:1)?'<div style="margin-block:6px 24px"><a class="ad-real" href="https://figurattez.com" target="_blank" rel="noopener sponsored"><span class="ad-lab">Publicidad</span><img src="img/ad-figurattez-300x250.webp" width="300" height="250" alt="Figúrattez · figurattez.com"></a></div>':'');}).join('')+'</div>';
+  var h='<section class="wrap"><article class="article"><a class="kick" href="'+(n.kind==="art"?"#articulos":"#noticias")+'">'+n.sec+'</a><h1>'+esc(n.t)+'</h1><p class="dek">'+esc(n.dek)+'</p><div class="meta">'+(n.by?byLink(n.by):'Redacción CIMA')+' · Publicado el '+fFecha(n.d)+'</div>'+shareBar(n)+(n.img?notaFoto(n,!!n.photos):'<div class="ph" style="aspect-ratio:16/9">[Imagen de la nota]</div>')+'<div class="body">'+n.body.map(function(p,i){return p.indexOf('## ')===0?'<h2 style="font-size:24px;margin:26px 0 12px">'+esc(p.slice(3))+'</h2>':(p.charAt(0)==='¿'?'<p><b style="font-family:var(--display);font-size:21px">'+esc(p)+'</b></p>':'<p>'+esc(p)+'</p>')+(n.photos&&n.photos[i]?notaFoto(n.photos[i],true):'')+(i===((n.body[1]||'').charAt(0)==='¿'?2:1)?'<div style="margin-block:6px 24px"><a class="ad-real" href="https://figurattez.com" target="_blank" rel="noopener sponsored"><span class="ad-lab">Publicidad</span><img src="img/ad-figurattez-300x250.webp" width="300" height="250" alt="Figúrattez · figurattez.com"></a></div>':'');}).join('')+'</div>';
   if(n.why) h+='<div class="why"><b>Por qué importa.</b> '+esc(n.why)+'</div>';
   if(n.kind!=="art") h+='<p class="src">Fuente: '+(n.url?'<a href="'+n.url+'"'+(n.url.charAt(0)==="#"?'':' class="src-link" target="_blank" rel="noopener"')+'>'+esc(n.src)+'</a>':esc(n.src))+'</p>';
   h+=shareBar(n);
