@@ -85,7 +85,7 @@ function shell({ title, summary, route, home = false, indexable = true, article,
   <a class="skip" href="#contenido">Ir al contenido</a>
   <header class="masthead"><div class="shell">
     <a class="brand" href="/" aria-label="Noticias CIMA, portada"><img src="/img/logo-cima-blanco.svg" alt="" width="36" height="36"><span>NOTICIAS <b>CIMA</b></span></a>
-    <nav aria-label="Secciones"><a href="/">Portada</a><a href="/#articulos">Artículos</a><a href="${section}"${home ? ' aria-current="page"' : ''}>Desde mi perspectiva</a></nav>
+    <nav aria-label="Secciones"><a href="/">Portada</a><a href="/#articulos">Artículos</a></nav>
   </div></header>
   <main id="contenido">
     ${content}

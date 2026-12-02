@@ -136,6 +136,16 @@ section{padding-block:36px}
 .mov{display:flex;gap:12px;background:var(--bg);border:1px solid var(--tint-line);padding:14px}
 .av{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;font-size:14px}
 .main-grid{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:48px}
+.articulos-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.36fr);grid-template-areas:"lista columna";align-items:start;gap:28px;margin-top:24px}
+.articulos-lista{grid-area:lista;min-width:0}
+.articulos-lista>.g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.perspectiva-panel{grid-area:columna;position:sticky;top:calc(64px + env(safe-area-inset-top,0px));padding:20px;background:var(--soft);border:1px solid var(--line);border-top:3px solid var(--brand)}
+.perspectiva-panel img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:65% 27%;margin-bottom:14px}
+.perspectiva-panel h2{font-family:var(--serif);font-size:clamp(27px,3vw,36px);line-height:1.05;margin:0 0 4px}
+.perspectiva-panel p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.perspectiva-panel .more{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:860px){.articulos-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"columna" "lista";gap:10px}.perspectiva-panel{position:static;display:grid;grid-template-columns:minmax(72px,120px) minmax(0,1fr);gap:14px;align-items:center}.perspectiva-panel img{margin:0;aspect-ratio:1;object-position:68% 25%}.perspectiva-panel p{margin:4px 0 0}}
+@media(max-width:560px){.articulos-lista>.g3{grid-template-columns:minmax(0,1fr)}.perspectiva-panel{padding:14px;grid-template-columns:minmax(64px,86px) minmax(0,1fr)}}
 .news a{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
 .news .thumb{aspect-ratio:4/3;background:var(--ph);max-width:100%}
 .news h3{font-size:22px;line-height:1.2;margin-block:4px}
@@ -467,7 +477,7 @@ form label.chk input{width:18px !important;height:18px !important;min-height:0 !
 </header></div>
 
 <nav class="main" aria-label="Secciones"><div class="wrap">
-  <a href="#portada">Portada</a><a href="#noticias">Noticias</a><a href="#articulos">Artículos</a><a href="/desde-mi-perspectiva/">Desde mi perspectiva</a><a href="#premios">Premios CIMA</a><a href="#festivales">Festivales</a><a href="#aprende">Aprende</a><a href="#empleos">Empleos</a><a href="#movimientos">Movimientos</a><a href="#directorio">Directorio</a>
+  <a href="#portada">Portada</a><a href="#noticias">Noticias</a><a href="#articulos">Artículos</a><a href="#premios">Premios CIMA</a><a href="#festivales">Festivales</a><a href="#aprende">Aprende</a><a href="#empleos">Empleos</a><a href="#movimientos">Movimientos</a><a href="#directorio">Directorio</a>
 </div></nav>
 
 <div class="adtop"><div class="wrap"><a class="ad-lb" href="https://lbm-la.com/" target="_blank" rel="noopener sponsored"><picture><source media="(max-width:760px)" srcset="img/ad-lbm-320x50.webp 1x, img/ad-lbm-320x50@2x.webp 2x" width="320" height="50"><img src="img/ad-lbm-728x90.webp" srcset="img/ad-lbm-728x90@2x.webp 2x" width="728" height="90" alt="LBM Comunicaciones · Sabemos de mercadeo y de botas que dejan huellas. Premios CIMA, creado y producido por LBM."></picture></a></div></div>
@@ -480,7 +490,7 @@ form label.chk input{width:18px !important;height:18px !important;min-height:0 !
       <p>Portal informativo de Premios CIMA: noticias de agencias, marcas y negocios de Venezuela, el Ranking CIMA y los festivales.</p>
       <a class="ft2-btn" href="#boletin">Suscríbete al boletín</a>
     </div>
-    <nav class="ft2-col" aria-label="Secciones"><h4>Secciones</h4><a href="#noticias">Noticias</a><a href="#articulos">Artículos</a><a href="/desde-mi-perspectiva/">Desde mi perspectiva</a><a href="#premios">Premios CIMA</a><a href="#ranking">Ranking</a><a href="#festivales">Festivales</a><a href="#aprende">Aprende</a><a href="#empleos">Empleos</a><a href="#directorio">Directorio</a></nav>
+    <nav class="ft2-col" aria-label="Secciones"><h4>Secciones</h4><a href="#noticias">Noticias</a><a href="#articulos">Artículos</a><a href="#premios">Premios CIMA</a><a href="#ranking">Ranking</a><a href="#festivales">Festivales</a><a href="#aprende">Aprende</a><a href="#empleos">Empleos</a><a href="#directorio">Directorio</a></nav>
     <nav class="ft2-col" aria-label="Participa"><h4>Participa</h4><a href="#envia-nota">Envía tu nota de prensa</a><a href="#publicidad">Anúnciate</a><a href="#empleos">Sube tu CV</a><a href="#puntos">Cómo se calcula el ranking</a><a href="/feed.xml" target="_blank" rel="noopener">Feed RSS</a><a href="#etica">Ética y correcciones</a><a href="#privacidad">Política de privacidad</a></nav>
     <div class="ft2-col"><h4>Contacto</h4><a href="mailto:proyectos@LBM-LA.com">proyectos@LBM-LA.com</a><a href="tel:+584143029886">0414 302 9886</a><span>Caracas, Venezuela</span></div>
   </div>
@@ -1253,7 +1263,9 @@ function artCards(list){
   return '<div class="g3" style="margin-top:12px">'+list.map(function(a){return '<a class="card" href="#'+a.id+'" style="padding:0;overflow:hidden">'+(a.img?'<img src="'+W(a.img)+'" alt="'+esc(a.cap||a.t)+'" style="width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 25%;display:block">':'<div class="ph" style="aspect-ratio:3/2">[Foto del autor]</div>')+'<span style="display:flex;flex-direction:column;gap:8px;padding:18px 20px 22px"><span class="kick">'+esc(a.sec)+'</span><h3>'+esc(a.t)+'</h3><span class="meta">'+esc((a.by||'').split(' · ')[0])+'</span><span class="more">Leer artículo →</span></span></a>';}).join('')+'</div>';
 }
 function vArticulos(){
-  return '<section class="wrap"><div class="kick">Artículos</div><h1 style="font-size:46px;margin:8px 0 10px">La voz de la industria</h1><p class="dek">Columnas y entrevistas de ganadores de Premios CIMA y referentes del mercadeo y la creatividad en Venezuela.</p>'+artCards(ART)+'</section>';
+  return '<section class="wrap"><div class="kick">Artículos</div><h1 style="font-size:46px;margin:8px 0 10px">La voz de la industria</h1><p class="dek">Columnas y entrevistas de ganadores de Premios CIMA y referentes del mercadeo y la creatividad en Venezuela.</p>'
+    +'<div class="articulos-layout"><aside class="perspectiva-panel" aria-labelledby="perspectiva-titulo"><img src="img/art-tata.webp" alt="" width="1500" height="1000"><div><h2 id="perspectiva-titulo">Desde mi perspectiva</h2><p>Por Tata López</p><a class="more" href="/desde-mi-perspectiva/">Ver el archivo de la columna</a></div></aside>'
+    +'<div class="articulos-lista">'+artCards(ART)+'</div></div></section>';
 }
 function vEnvia(){
   var h='<section class="wrap"><div class="kick">Noticias</div><h1 style="font-size:46px;margin:8px 0 10px">Envía tu nota de prensa</h1><p class="dek">Agencias, marcas y medios pueden proponer lanzamientos, campañas, nombramientos, cuentas nuevas y premios. El equipo editorial revisa cada nota antes de publicarla.</p>';
