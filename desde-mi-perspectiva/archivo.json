@@ -1,0 +1,455 @@
+{
+  "portrait": "/img/art-tata.webp",
+  "portraitCredit": "Archivo de Noticias CIMA",
+  "articles": [
+    {
+      "id": "5-herramientas-de-marketing",
+      "title": "5 herramientas de marketing indispensables para el 2020",
+      "year": 2020,
+      "topic": "Mercadeo y marcas",
+      "summary": "La experiencia del cliente, la escucha y el contenido como puntos de partida para planificar el mercadeo en Venezuela."
+    },
+    {
+      "id": "la-nomofobia",
+      "title": "La nomofobia es parte de la estrategia",
+      "topic": "Tecnología y sociedad",
+      "summary": "La dependencia del teléfono móvil y su influencia en la forma en que las marcas se relacionan con las personas."
+    },
+    {
+      "id": "el-marketing-en-tiempos-de-coronavirus",
+      "title": "El marketing en tiempos de coronavirus",
+      "year": 2020,
+      "topic": "Comunicación y crisis",
+      "summary": "Cómo algunas marcas adaptaron su comunicación durante las primeras semanas de la pandemia."
+    },
+    {
+      "id": "el-marketing-en-tiempos-de-coronavirus-2",
+      "title": "El marketing en tiempos de coronavirus (II)",
+      "date": "2020-04-14",
+      "topic": "Comunicación y crisis",
+      "summary": "Qué aprendieron las marcas sobre empatía, teletrabajo y atención al cliente durante el aislamiento.",
+      "sources": [
+        {
+          "name": "El Pitazo (archivo)",
+          "url": "https://storage.googleapis.com/qurium/elpitazo.net/opinion-el-marketing-en-tiempos-de-coronavirus-ii.html"
+        }
+      ]
+    },
+    {
+      "id": "pandemias-y-comunicaciones-estrategicas",
+      "title": "Pandemias, epidemias y comunicaciones estratégicas",
+      "year": 2020,
+      "topic": "Comunicación y crisis",
+      "summary": "El valor de la empatía y la planificación al comunicar en medio de una emergencia.",
+      "sources": [
+        {
+          "name": "Business Venezuela · edición 370",
+          "url": "https://www.revistabusinessvenezuela.com/wp-content/uploads/2025/05/BV370.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "id": "el-valor-de-lo-tangible",
+      "title": "El valor de lo tangible",
+      "year": 2020,
+      "topic": "Mercadeo y marcas",
+      "summary": "Qué aportan los encuentros presenciales y qué pueden ofrecer los eventos virtuales."
+    },
+    {
+      "id": "responsabilidad-digital-de-las-marcas",
+      "title": "¿Quedaremos adictos? Responsabilidad digital de las marcas",
+      "year": 2020,
+      "topic": "Tecnología y sociedad",
+      "summary": "La responsabilidad de las marcas ante hábitos digitales cada vez más intensos.",
+      "sources": [
+        {
+          "name": "Business Venezuela · edición 372",
+          "url": "https://www.revistabusinessvenezuela.com/wp-content/uploads/2025/05/BV372.pdf#page=60"
+        }
+      ]
+    },
+    {
+      "id": "un-retail-renovado",
+      "title": "Un retail renovado",
+      "year": 2020,
+      "topic": "Mercadeo y marcas",
+      "summary": "Cambios en los hábitos de compra y el papel de la tecnología en el comercio minorista."
+    },
+    {
+      "id": "el-poder-del-networking",
+      "title": "El poder del networking",
+      "year": 2020,
+      "topic": "Industria y liderazgo",
+      "summary": "Cómo los vínculos profesionales pueden abrir oportunidades y fortalecer una marca personal."
+    },
+    {
+      "id": "marketing-tras-las-comunidades",
+      "title": "El marketing tras las comunidades que más consumen",
+      "year": 2020,
+      "topic": "Mercadeo y marcas",
+      "summary": "Una mirada al vínculo entre las marcas y las comunidades LGBT durante el mes del orgullo."
+    },
+    {
+      "id": "juego-de-egos",
+      "title": "Juego de egos",
+      "subtitle": "¿Cómo lograr que las marcas personales y corporativas trabajen juntas?",
+      "date": "2020-08-25",
+      "topic": "Industria y liderazgo",
+      "summary": "El papel de los equipos al construir una relación entre marca personal y marca corporativa.",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://es.linkedin.com/pulse/juego-de-egos-c%C3%B3mo-lograr-que-las-marcas-personales-y-tata-lopez"
+        }
+      ]
+    },
+    {
+      "id": "seduccion-y-peligro-en-el-mundo-online",
+      "title": "Seducción y peligro en el mundo online",
+      "year": 2020,
+      "topic": "Tecnología y sociedad",
+      "summary": "Hábitos de navegación y riesgos de la exposición en internet."
+    },
+    {
+      "id": "eres-ciudadano-digital",
+      "title": "¿Eres ciudadano digital?",
+      "year": 2020,
+      "topic": "Tecnología y sociedad",
+      "summary": "Qué implica participar en una sociedad atravesada por la transformación digital."
+    },
+    {
+      "id": "tendencias-del-marketing-del-2021",
+      "title": "Tendencias del marketing del 2021",
+      "year": 2020,
+      "topic": "Mercadeo y marcas",
+      "summary": "Una mirada desde 2020 a los cambios que podían definir el mercadeo al año siguiente."
+    },
+    {
+      "id": "no-al-marketing-digital",
+      "title": "Cerrando otro año pandémico: no al marketing digital",
+      "date": "2021-10-22",
+      "topic": "Mercadeo y marcas",
+      "summary": "Una reflexión sobre el lugar de lo digital dentro de la estrategia de mercadeo.",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://es.linkedin.com/pulse/cerrando-otro-a%C3%B1o-pand%C3%A9mico-al-marketing-digital-tata-l%C3%B3pez"
+        }
+      ]
+    },
+    {
+      "id": "uniendo-puntos-se-llega-a-la-cima",
+      "title": "Uniendo puntos se llega a la cima",
+      "year": 2022,
+      "topic": "Industria y liderazgo",
+      "summary": "Cómo las conexiones que hizo Tata López al emprender dieron forma a LBM y a CIMA."
+    },
+    {
+      "id": "experiencias-virtuales-de-marca",
+      "title": "Experiencias virtuales de marca",
+      "year": 2022,
+      "topic": "Tecnología y sociedad",
+      "summary": "Las posibilidades de la publicidad en espacios virtuales y su relación con las experiencias presenciales."
+    },
+    {
+      "id": "el-consumidor-en-2022",
+      "title": "¿Qué pasó con el consumidor en el 2022?",
+      "year": 2022,
+      "topic": "Mercadeo y marcas",
+      "summary": "Cómo cambiaron las decisiones de compra en Venezuela durante la reactivación de 2022."
+    },
+    {
+      "id": "pandemia-antesala-a-la-inteligencia-artificial",
+      "title": "Pandemia, antesala a la inteligencia artificial",
+      "year": 2023,
+      "topic": "Tecnología y sociedad",
+      "summary": "Una reflexión sobre la adopción de tecnología durante la pandemia y el aprendizaje ante la inteligencia artificial."
+    },
+    {
+      "id": "el-mayor-reto-de-la-inclusion",
+      "title": "El mayor reto de la inclusión es que siempre queda alguien insatisfecho",
+      "year": 2023,
+      "topic": "Tecnología y sociedad",
+      "summary": "Qué exige incorporar la inclusión a las prácticas de una organización y a su comunicación."
+    },
+    {
+      "id": "el-poder-del-entretenimiento",
+      "title": "El poder del entretenimiento ante el consumidor",
+      "date": "2024-09-06",
+      "topic": "Mercadeo y marcas",
+      "summary": "Cómo el entretenimiento permite a una marca ocupar un lugar en la vida cotidiana de su público.",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://es.linkedin.com/pulse/el-poder-del-entretenimiento-ante-el-consumidor-tata-l%C3%B3pez-0f8se"
+        }
+      ]
+    },
+    {
+      "id": "ego-creativo",
+      "title": "Ego creativo: la competencia silenciosa en la publicidad",
+      "date": "2024-10-11",
+      "topic": "Industria y liderazgo",
+      "summary": "Cómo el ego influye en la innovación, la colaboración y la competencia entre agencias.",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://es.linkedin.com/pulse/ego-creativo-la-competencia-silenciosa-en-publicidad-tata-l%C3%B3pez-emzmc"
+        }
+      ]
+    },
+    {
+      "id": "unidos-somos-mas-fuertes",
+      "title": "Unidos somos más fuertes",
+      "subtitle": "La importancia de los gremios en Venezuela",
+      "date": "2024-12-06",
+      "topic": "Industria y liderazgo",
+      "summary": "Lo que aporta participar activamente en un gremio, desde la formación hasta la defensa de intereses comunes.",
+      "sources": [
+        {
+          "name": "LinkedIn · Los gremios: ser y estar activamente es productivo",
+          "url": "https://es.linkedin.com/pulse/los-gremios-ser-y-estar-activamente-es-productivo-tata-l%C3%B3pez-mxb9e"
+        }
+      ]
+    },
+    {
+      "id": "la-huella-en-el-asfalto",
+      "title": "La huella en el asfalto: un caso de estudio en experiencia de marca",
+      "year": 2025,
+      "topic": "Mercadeo y marcas",
+      "summary": "La Gatorade Caracas Rock como ejemplo de cómo una experiencia deportiva puede construir una relación con una marca."
+    },
+    {
+      "id": "de-la-invitacion-al-impacto",
+      "title": "De la invitación al impacto",
+      "subtitle": "Cómo una convocatoria estratégica multiplica el éxito en una preventa",
+      "date": "2025-11-19",
+      "topic": "Comunicación y crisis",
+      "summary": "Por qué la segmentación de los invitados y el seguimiento pueden convertir un lanzamiento en una oportunidad de negocio.",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://es.linkedin.com/pulse/de-la-invitaci%C3%B3n-al-impacto-tata-l%C3%B3pez-ajxke"
+        }
+      ]
+    },
+    {
+      "id": "de-la-supervivencia-a-la-abundancia",
+      "title": "De la supervivencia a la abundancia: el nuevo tablero del marketing en Venezuela",
+      "year": 2026,
+      "topic": "Mercadeo y marcas",
+      "summary": "Qué prioridades propone la autora para un mercadeo venezolano que empieza a mirar más allá de la urgencia."
+    },
+    {
+      "id": "cima-el-renacer-del-marketing-venezolano",
+      "title": "CIMA: el renacer del marketing venezolano",
+      "subtitle": "Una chispa en la tormenta",
+      "year": 2026,
+      "topic": "Industria y liderazgo",
+      "summary": "El relato de Tata López sobre los orígenes de CIMA y las alianzas que impulsaron el proyecto."
+    },
+    {
+      "id": "reconfigurando-el-marketing",
+      "title": "Reconfigurando el marketing",
+      "year": 2026,
+      "topic": "Mercadeo y marcas",
+      "summary": "El lugar de la creatividad, la tecnología y el conocimiento del consumidor en el mercadeo venezolano."
+    },
+    {
+      "id": "cuando-la-tierra-se-mueve",
+      "title": "Cuando la tierra se mueve, nos unimos",
+      "subtitle": "Lo que el terremoto nos enseñó sobre alianzas, crisis y comunicación estratégica",
+      "date": "2026-07-28",
+      "topic": "Comunicación y crisis",
+      "summary": "Una reflexión sobre las alianzas y el tono que exige la comunicación de marcas y organizaciones durante una emergencia.",
+      "sources": [
+        {
+          "name": "LinkedIn · Cuando la tierra se mueve…",
+          "url": "https://es.linkedin.com/pulse/cuando-la-tierra-se-mueve-tata-l%C3%B3pez-mpwse"
+        }
+      ]
+    },
+    {
+      "id": "la-leccion-de-ulises",
+      "title": "La lección de Ulises para las marcas que no se quieren ir",
+      "year": 2026,
+      "topic": "Mercadeo y marcas",
+      "summary": "Qué puede enseñar la historia de Ulises a las marcas que quieren sostener su propósito en momentos de incertidumbre.",
+      "republicationApproved": true,
+      "body": [
+        {
+          "text": "Ulises sabía que las sirenas cantaban exactamente lo que él más quería oír. Por eso no se tapó los oídos, sino que se hizo atar al mástil: quería escuchar el canto sin dejarse arrastrar por él. Recordé este mito al sintetizar las conclusiones de dos encuentros recientes: el Comité de Mercadeo de VenAmCham de agosto y el evento: De la crisis a la acción” de Marcas que Hablan. Frente a un escenario político complejo, una facturación a la baja y una inflación sin tregua, ambos foros coincidieron en una misma premisa: no es momento de soltar el timón, sino de mantener el rumbo."
+        },
+        {
+          "text": "En el comité lo dijeron sin rodeos: por exceso de precaución, perdemos visibilidad y recordación de marca. Callarse cuando el negocio se enfría parece una decisión prudente, pero es, en realidad, el canto de sirena más peligroso. El mercado no se detiene a esperarnos; cuando llegue la recuperación, el consumidor recordará a quien estuvo presente, no necesariamente a quien gastó más, sino a quien jamás se fue."
+        },
+        {
+          "text": "Esta es una idea incómoda para cualquier empresa que cuida cada bolívar. En nuestra coyuntura, la velocidad de circulación del dinero obliga a ser eficientes, pero mover el flujo es lo que mantiene el consumo activo y sostiene el cierre de año. Aunque la inflación presione, el consumo se ha mantenido -como señaló Pedro Quintana, de Atenas Grupo Consultor-. Así que ese dato transforma la interrogante: la pregunta ya no es ¿debo comunicar?, sino ¿cómo comunico mejor con lo que tengo?. Como Ulises: se escucha la tormenta, pero se permanece atado al mástil."
+        },
+        {
+          "text": "Ninguna travesía se navega a ciegas. De ambos espacios producen tres posibles coordenadas estratégicas:"
+        },
+        {
+          "text": "La data como brújula: Es el insumo fundamental para un mercadeo quirúrgico y de alta precisión."
+        },
+        {
+          "text": "Escuchar al consumidor venezolano: Un cliente cada vez más informado, exigente y analítico es la única guía para acertar en un mercado cambiante."
+        },
+        {
+          "text": "Tecnología con propósito: La tecnología bien empleada multiplica. El reto no radica en automatizar por automatizar, sino en poner la innovación al servicio del ser humano detrás de cada compra."
+        },
+        {
+          "text": "Hay una reflexión final que resuena con fuerza: el venezolano que se queda se está preparando para orientar a quienes vendrán, enseñándoles cómo nos movemos y consumimos aquí. Al mismo tiempo, emerge una generación de relevo hiperinformada que necesita guía para canalizar su potencial. Por ello, apostar por la formación continua no es un gasto, sino la inversión más inteligente para preparar a la tripulación."
+        },
+        {
+          "text": "Al final, en esta particular Odisea que le toca navegar al empresariado venezolano, a la Ítaca de la recuperación y la prosperidad no llegarán quienes se taparon los oídos por miedo ni quienes se dejaron arrastrar por los cantos del pánico, llegarán aquellas marcas que supieron resistir atadas al mástil de su propósito, formando a su gente y manteniendo el rumbo firme hasta tocar tierra firme."
+        }
+      ],
+      "manuscriptDate": "2026-08-27"
+    },
+    {
+      "id": "lo-que-se-reconoce-se-eleva",
+      "title": "Lo que se reconoce, se eleva",
+      "date": "2026-10-27",
+      "topic": "Industria y liderazgo",
+      "summary": "La fundadora de Premios CIMA explica por qué reconocer el trabajo bien hecho eleva a toda la industria.",
+      "internalPath": "/articulos/lo-que-se-reconoce-se-eleva/",
+      "sources": [
+        {
+          "name": "Noticias CIMA",
+          "url": "/articulos/lo-que-se-reconoce-se-eleva/"
+        }
+      ]
+    },
+    {
+      "id": "el-pozo-activo-e-inagotable",
+      "title": "El pozo activo e inagotable",
+      "date": "2026-11-21",
+      "topic": "Industria y liderazgo",
+      "summary": "La creatividad venezolana también genera empleo, exporta talento y construye marca país. Tata López examina qué hace falta para medirla y darle valor.",
+      "sources": [
+        {
+          "name": "LinkedIn",
+          "url": "https://es.linkedin.com/pulse/el-pozo-activo-e-inagotable-tata-l%C3%B3pez-c2zxe"
+        },
+        {
+          "name": "MarketingDirecto.com",
+          "url": "https://www.marketingdirecto.com/punto-de-vista/la-columna/pozo-activo-e-inagotable"
+        }
+      ],
+      "republicationApproved": true,
+      "body": [
+        {
+          "text": "Durante décadas, al mundo le bastaban tres palabras para hablar de Venezuela: petróleo, telenovelas y mujeres bellas. Del petróleo hablamos todos los días y mucho más en estos días. De lo demás, casi nunca, aunque detrás había una industria enorme. Las telenovelas daban trabajo a miles de guionistas, actores, técnicos y productores, y llevaron nuestro acento a medio mundo."
+        },
+        {
+          "text": "A finales de octubre, cinco gremios publicitarios de la región se reunieron por primera vez en Cartagena. Por Venezuela asistió Alberto Chumaceiro, presidente de FEVAP, y trajo un dato que me quedó dando vueltas: en Colombia, la economía creativa ya aporta más al PIB que el café. Si ellos lograron que sus ideas pesen más que su producto bandera, ¿por qué nosotros no podemos construir riqueza más allá del barril?"
+        },
+        {
+          "text": "Cuando hablo de economía creativa pienso en todo lo que nace de una idea: la publicidad, el cine y la televisión, la música, el diseño, la moda, la gastronomía, los contenidos digitales. Su impacto se siente mucho más allá de nuestro gremio."
+        },
+        {
+          "text": "Basta pensar en un comercial de 30 segundos. Para hacerlo posible se mueven productoras, estudios de sonido, fotógrafos, músicos, locaciones, imprentas, medios y proveedores. Son decenas de familias trabajando alrededor de una idea."
+        },
+        {
+          "text": "Además, la creatividad se exporta sin pasar por una aduana. Hoy un equipo en Caracas puede crear una campaña para Madrid, Miami o Bogotá y cobrarla en divisas sin moverse de aquí."
+        },
+        {
+          "text": "También ayuda a que el talento se quede. Muchos profesionales se fueron en estos años, y cada proyecto creativo bien pagado es un motivo para quedarse y, a veces, para volver, como es el caso de varias agencias y casas productoras que ya están volviendo a casa."
+        },
+        {
+          "text": "Y cuando una idea venezolana gana en Cannes, el mundo nos mira distinto. Eso también es marca país. Este año se notó: pasamos de 3 a 8 casos, de 14 a 24 inscripciones y de 22 a 30 delegados, y Venezuela llegó al puesto 21 del ranking de países. Nos reconocieron por crecer rápido y con muy poca inversión, y eso me enorgullece. En Premios CIMA lo vivo de cerca, porque este año las inscripciones pasaron de 85 a 313."
+        },
+        {
+          "text": "Ese reconocimiento tiene nombre propio. FEVAP es la representante oficial de Cannes Lions en Venezuela y este año obtuvo la plata como representante del año, solo detrás de España. Al anunciar el premio, Simon Cook, CEO de Cannes Lions, destacó que en apenas dos años de regreso habíamos logrado reconectar a nuestra industria, desde los jóvenes talentos hasta sus principales líderes, y crecer de forma sostenida en participación. Lo describió como una historia de resiliencia, ambición y del poder de la creatividad. Quedar segundos detrás de un mercado como el español, con muchos más recursos y una trayectoria mucho más larga, demuestra que cuando el gremio se organiza, el talento responde."
+        },
+        {
+          "text": "No quiero pintar un panorama color de rosa. En la región la inversión publicitaria cayó al 2,4% de las ventas y todavía hay licitaciones en las que agencias entregan estrategia y creatividad gratis. Las marcas, en cambio, pagan cuando entienden lo que reciben y según lo conversado en Cartagena: el 57% pagaría por analítica de datos y el 45% ya remunera proyectos de inteligencia artificial."
+        },
+        {
+          "text": "Esopo contaba la historia de un granjero cuya gallina ponía un huevo de oro cada día. Impaciente, la abrió para sacarle todo el oro de una vez y no encontró nada. Con la creatividad pasa igual: si la exprimimos con licitaciones gratuitas o la cobramos por horas, matamos lo que la hace valiosa."
+        },
+        {
+          "text": "Por eso creo que hay que defender a nuestras agencias y a nuestro talento. Con la apertura llegarán marcas y agencias internacionales, y bienvenidas sean, porque más competencia suele traer más clientes y obliga a todos a subir el nivel. Pero hay algo que ninguna trae en la maleta: el conocimiento del consumidor venezolano. Nosotros sabemos cómo compra, qué lo hace reír, qué lo conmueve y cómo se las ha ingeniado para resolver en medio de tantas dificultades. Eso se aprende trabajando aquí, año tras año, y sobre eso podemos construir nuestra economía creativa."
+        },
+        {
+          "text": "Hace falta trabajo concreto, y lo digo desde FEVAP, donde soy primera vicepresidenta, y desde Premios CIMA. ¡Hay que medirnos porque tenemos con qué! En la región se impulsa un estudio latinoamericano sobre el impacto de la creatividad en el PIB, y Venezuela tiene que estar ahí con sus propios números. También hay que seguir fortaleciendo la casa gremial y en la próxima elección de junta seguiremos trabajando en pro de las agencias, los clientes y los consumidores."
+        },
+        {
+          "text": "Con las marcas toca sentarnos a conversar desde los problemas que compartimos, y con las universidades, preparar juntos a los que vienen. Pero sobre todo, nos toca contar con orgullo lo que hacemos. Quejarnos no nos ha hecho más visibles. Mostrar resultados, sí, y la creatividad venezolana tiene muchos que mostrar."
+        },
+        {
+          "text": "El petróleo se saca una sola vez. Una buena idea se puede vender mil veces, y quien la tuvo sigue aquí, pensando ya en la próxima. Ese es nuestro pozo inagotable."
+        }
+      ]
+    },
+    {
+      "id": "preventas-el-arte-de-anticiparse",
+      "title": "Preventas: el arte de anticiparse",
+      "year": 2026,
+      "topic": "Mercadeo y marcas",
+      "summary": "Lo que las preventas de medios revelan sobre la planificación comercial y las apuestas publicitarias para 2027.",
+      "republicationApproved": true,
+      "body": [
+        {
+          "text": "En estas últimas semanas he tenido la oportunidad de asistir a diferentes preventas de medios de comunicación en Venezuela y escuchar las apuestas comerciales para el 2027. En uno de estos encuentros me llevé una grata sorpresa: tres líderes de la comercialización publicitaria del país iniciaron su exposición con una fotografía de ellos juntos en los Premios CIMA. Confieso que me emocionó, porque justamente una de las razones por las que creé estos premios fue propiciar espacios de encuentro y reconocimiento entre quienes hacemos vida en esta industria."
+        },
+        {
+          "text": "Para quienes tenemos unos cuantos años en el medio, las preventas nos remontan a grandes fiestas, artistas, espectaculares producciones y cierre de importantes negocios. Hoy, estos encuentros han evolucionado hacia conversaciones más personalizadas, donde los medios presentan sus apuestas de contenido y las oportunidades comerciales para las marcas."
+        },
+        {
+          "text": "Entre tanta información, hubo un dato que me dejó pensando: según estimaciones de líderes comerciales del sector, actualmente se vende menos del 10% de lo que se comercializaba en publicidad hace 30 años en Venezuela. ¡Imagínense cuánto terreno tenemos por recuperar!"
+        },
+        {
+          "text": "Desde las agencias, debemos evaluar los medios como espacios de oportunidad para conectar productos y servicios con sus consumidores. Más allá de los rankings de audiencia, debemos preguntarnos: ¿en qué momento podemos ser relevantes para quien queremos conquistar?"
+        },
+        {
+          "text": "¿Cuántas veces al día saltamos una publicidad? Incluso nosotros, que vivimos de ella, lo hacemos. Así que estar por estar puede resultar contraproducente. La frecuencia publicitaria debe ir acompañada de pertinencia, oportunidad y creatividad. Lograr que un producto fluya naturalmente dentro del contenido que disfruta el consumidor será uno de los grandes retos de los estrategas."
+        },
+        {
+          "heading": "EL CONSUMIDOR NO ES UNIMEDIOS"
+        },
+        {
+          "text": "Escuchamos radio mientras manejamos, revisamos las redes sociales en cualquier momento del día y disfrutamos de la televisión o del streaming desde diferentes dispositivos. Somos consumidores multiplataforma, por lo que nuestras estrategias publicitarias deben contemplar esa misma dinámica."
+        },
+        {
+          "text": "La televisión tiene el poder de generar notoriedad de marca (awareness) a través de una experiencia audiovisual envolvente; la radio cuenta con una maravillosa flexibilidad creativa, inmediatez y capacidad de segmentación por afinidad y territorio; mientras que las plataformas digitales permiten personalizar mensajes, extender la vida de los contenidos y propiciar conversiones, es decir, vender."
+        },
+        {
+          "text": "Además, en tiempos de fake news, los medios con responsabilidad editorial ofrecen un respaldo institucional que debemos valorar al momento de asociar nuestras marcas con determinados contenidos."
+        },
+        {
+          "text": "Y, por favor, ¡mosca con los influencers! Procuren que quienes representen sus marcas tengan afinidad con ellas y sean coherentes con lo que pregonan. La confianza cuesta mucho construirla y muy poco perderla."
+        },
+        {
+          "heading": "RECUPEREMOS EL HÁBITO DE PLANIFICAR"
+        },
+        {
+          "text": "Recordemos la fábula de Esopo, La cigarra y la hormiga. Mientras una disfrutaba del verano, la otra se preparaba para el invierno. En nuestro caso, tenemos una buena oportunidad para anticiparnos a un escenario comercial más competitivo."
+        },
+        {
+          "text": "Las preventas permiten asegurar espacios publicitarios, negociar beneficios por volumen, planificar inversiones y, algo que disfruto particularmente, disponer de tiempo para crear estrategias integradas entre diferentes medios."
+        },
+        {
+          "text": "También me entusiasma la apuesta por las producciones nacionales para el consumo nacional. Detrás de cada programa de televisión, espacio radial o contenido digital hay guionistas, productores, artistas, técnicos y un sinfín de profesionales venezolanos que, además de generar cultura, dinamizan nuestra economía."
+        },
+        {
+          "text": "De cara al 2027, ante las expectativas de apertura económica y la posible llegada de nuevos competidores internacionales, debemos aprovechar una ventaja competitiva que tenemos: conocemos al venezolano, sabemos qué lo entretiene, qué lo conmueve y cómo se las ingenia para comprar."
+        },
+        {
+          "text": "Por ello, me complace ver a los medios conversar como aliados y entender el poder que tenemos como industria cuando trabajamos en conjunto. Aquella fotografía de Premios CIMA con la que inicié este artículo me reafirma que vamos por buen camino."
+        },
+        {
+          "text": "Durante años los venezolanos nos hemos graduado con honores en el arte de resolver. Ahora nos toca recuperar el arte de anticiparnos."
+        },
+        {
+          "text": "Así que, estimados empresarios, ¿está su empresa preparada para vender en el 2027?"
+        },
+        {
+          "text": "Seguimos construyendo país."
+        }
+      ],
+      "manuscriptDate": "2026-12-01"
+    }
+  ]
+}
